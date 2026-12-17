@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011407-B5B5-ThreeByThreeBipartiteRamseyHasUnitCubicConstant",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "efdd41fb8dee5937b5b2f909d7425dddb492f539bf06ca2ee333900b6a69c0ab",
+      "source": {
+        "revision": "5080e7a1622078923fe1443de25ca7f7d1494e1d",
+        "path": "README.md",
+        "sha256": "0687b1998de5ea33239d5756f77054bf6c8b9a8a9d950044f32a195e80b83e95",
+        "authors": [
+          "Noga Alon",
+          "Lajos Rónyai",
+          "Tibor Szabó"
+        ],
+        "locator": "Alon–Rónyai–Szabó (1999), author PDF p. 6, Section 3, Theorem 3 and proof. Ramsey number convention on PDF p. 5. Erdős Problems 558, commentary.",
+        "prior_credit": "Alon, Rónyai and Szabó proved the exact leading constant in Theorem 3. Their Ramsey number is the largest complete graph order admitting an avoiding coloring, which is one less than the least forcing order used here."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $K_{3,3}$ be the complete bipartite graph with three vertices in each part. Its multicolor Ramsey number satisfies\n$$\\lim_{k\\to\\infty}\\frac{R_k(K_{3,3})}{k^3}=1.$$",
+          "title": "The exact cubic leading constant for the multicolor Ramsey number of the three-by-three complete bipartite graph",
+          "value": "This formulation fixes the leading constant as well as the cubic growth rate. It uses the least forcing order in Erdős Problem 558."
+        },
+        "zh": {
+          "statement": "设 $K_{3,3}$ 为两侧各有三个顶点的完全二部图。它的多色 Ramsey 数满足\n$$\\lim_{k\\to\\infty}\\frac{R_k(K_{3,3})}{k^3}=1.$$",
+          "title": "三对三完全二部图的多色 Ramsey 数的三次首项系数",
+          "value": "这条命题同时固定三次增长率和首项系数，并采用 Erdős 第 558 题中的最小强制阶约定。"
+        }
+      }
+    }
+  }
 }
